@@ -1,0 +1,1192 @@
+{
+  "id": "ivan-ilyich",
+  "title": "The Death of Ivan Ilyich",
+  "titlePt": "A Morte de Ivan Ilitch",
+  "author": "Leo Tolstoy",
+  "year": 1886,
+  "publicDomain": true,
+  "sourceNote": "Resumo original, escrito para este app. A obra de Tolstói está em domínio público.",
+  "tags": [
+    "literatura",
+    "filosofia",
+    "medicina"
+  ],
+  "reason": "Um clássico sobre doença, verdade e o que faz uma vida valer a pena.",
+  "lessons": [
+    {
+      "id": "ivan-ilyich-1",
+      "title": "A Perfect House",
+      "level": "A2",
+      "names": [
+        "Ivan",
+        "Ilyich",
+        "Russia",
+        "St",
+        "Petersburg"
+      ],
+      "paragraphs": [
+        [
+          "Ivan Ilyich was a judge in Russia.",
+          "He worked hard, he earned good money, and people respected him.",
+          "He always did the correct things.",
+          "He married a young woman from a good family, and they had children.",
+          "But the marriage was not happy.",
+          "When his wife complained, Ivan spent more time at work.",
+          "In the evenings, he played cards with his friends."
+        ],
+        [
+          "Then he got a better job in St. Petersburg.",
+          "He was very pleased.",
+          "He found a beautiful house there and chose the furniture himself.",
+          "He wanted everything to look elegant.",
+          "Actually, the house looked like the houses of many other people who wanted to seem rich."
+        ],
+        [
+          "One day, Ivan climbed a ladder because he wanted to show a worker how to hang the curtains.",
+          "He slipped and hit his side.",
+          "It hurt, but only for a short time, and he laughed about it later with his family.",
+          "They moved into the new house, and life seemed perfect.",
+          "Ivan did not know it yet, but that small accident was the beginning of the end."
+        ]
+      ],
+      "grammar": {
+        "category": "tempo verbal",
+        "title": "Passado simples: worked, got, found",
+        "explanation": "Para contar algo que já terminou, use o passado simples. Muitos verbos só ganham ‑ed no fim. Outros, muito usados, mudam de forma e precisam ser memorizados. A forma é a mesma para todas as pessoas: I worked, he worked, they worked.",
+        "examples": [
+          {
+            "en": "He worked hard.",
+            "pt": "Ele trabalhava muito. (work → worked, regular)"
+          },
+          {
+            "en": "He got a better job.",
+            "pt": "Ele conseguiu um emprego melhor. (get → got, irregular)"
+          },
+          {
+            "en": "He found a beautiful house.",
+            "pt": "Ele encontrou uma casa bonita. (find → found, irregular)"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "What did Ivan do when his wife complained?",
+          "options": [
+            "He talked to her about the problem.",
+            "He spent more time at work.",
+            "He moved to another country."
+          ],
+          "answer": 1,
+          "explanation": "O texto diz “Ivan spent more time at work”: ele fugia do problema passando mais tempo no trabalho."
+        },
+        {
+          "id": "q2",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "What was the house in St. Petersburg like?",
+          "options": [
+            "It was similar to many other houses.",
+            "It was different from all the other houses.",
+            "It was small and ugly."
+          ],
+          "answer": 0,
+          "explanation": "“Looked like the houses of many other people”: parecia com a casa de muita gente que queria parecer rica. Aqui, “like” quer dizer “como”, não “gostar”."
+        },
+        {
+          "id": "q3",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "How did Ivan have his accident?",
+          "options": [
+            "He fell in the street.",
+            "He was in a fight with a worker.",
+            "He slipped when he was on a ladder."
+          ],
+          "answer": 2,
+          "explanation": "Ele subiu em uma escada (“climbed a ladder”), escorregou (“slipped”) e bateu a lateral do corpo."
+        },
+        {
+          "id": "q4",
+          "type": "grammar",
+          "category": "tempo verbal",
+          "prompt": "Ivan ___ a beautiful house in the city.",
+          "options": [
+            "finded",
+            "found",
+            "finds yesterday"
+          ],
+          "answer": 1,
+          "explanation": "“Find” é irregular: o passado é “found”. A forma “finded” não existe."
+        },
+        {
+          "id": "q5",
+          "type": "grammar",
+          "category": "tempo verbal",
+          "prompt": "Last year, they ___ into a new house.",
+          "options": [
+            "move",
+            "moves",
+            "moved"
+          ],
+          "answer": 2,
+          "explanation": "“Last year” mostra que a ação já terminou, então o verbo vai para o passado. “Move” é regular: moved."
+        }
+      ],
+      "writing": {
+        "prompt": "Ivan wanted a perfect house because he wanted to seem rich. Did you ever want something because of other people? What happened?",
+        "promptPt": "Ivan queria uma casa perfeita para parecer rico. Você já quis algo por causa dos outros? O que aconteceu?",
+        "starters": [
+          "When I was younger, I wanted…",
+          "I bought… because…",
+          "Later, I understood that…"
+        ]
+      },
+      "glossary": [
+        {
+          "term": "judge",
+          "pt": "juiz",
+          "ipa": "dʒʌdʒ",
+          "pos": "substantivo"
+        },
+        {
+          "term": "worked",
+          "pt": "trabalhava",
+          "ipa": "wɜːrkt",
+          "pos": "verbo",
+          "base": "work"
+        },
+        {
+          "term": "earned",
+          "pt": "ganhava (dinheiro, com o trabalho)",
+          "ipa": "ɜːrnd",
+          "pos": "verbo",
+          "base": "earn",
+          "note": "“Earn” é ganhar pelo trabalho; “win” é ganhar jogo ou prêmio."
+        },
+        {
+          "term": "respected",
+          "pt": "respeitavam",
+          "ipa": "rɪˈspektɪd",
+          "pos": "verbo",
+          "base": "respect"
+        },
+        {
+          "term": "correct",
+          "pt": "corretas",
+          "ipa": "kəˈrekt",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "married",
+          "pt": "casou-se com",
+          "ipa": "ˈmærid",
+          "pos": "verbo",
+          "base": "marry",
+          "note": "Em inglês não se usa “with”: he married a woman."
+        },
+        {
+          "term": "marriage",
+          "pt": "casamento (a vida de casado)",
+          "ipa": "ˈmærɪdʒ",
+          "pos": "substantivo"
+        },
+        {
+          "term": "complained",
+          "pt": "reclamava",
+          "ipa": "kəmˈpleɪnd",
+          "pos": "verbo",
+          "base": "complain"
+        },
+        {
+          "term": "spent",
+          "pt": "passava (tempo)",
+          "ipa": "spent",
+          "pos": "verbo",
+          "base": "spend",
+          "note": "“Spend” serve para tempo e para dinheiro."
+        },
+        {
+          "term": "played cards",
+          "pt": "jogava baralho",
+          "ipa": "pleɪd kɑːrdz",
+          "pos": "expressão",
+          "base": "play cards"
+        },
+        {
+          "term": "got",
+          "pt": "conseguiu",
+          "ipa": "ɡɑːt",
+          "pos": "verbo",
+          "base": "get"
+        },
+        {
+          "term": "better",
+          "pt": "melhor",
+          "ipa": "ˈbetər",
+          "pos": "adjetivo",
+          "base": "good"
+        },
+        {
+          "term": "pleased",
+          "pt": "contente, satisfeito",
+          "ipa": "pliːzd",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "found",
+          "pt": "encontrou",
+          "ipa": "faʊnd",
+          "pos": "verbo",
+          "base": "find"
+        },
+        {
+          "term": "chose",
+          "pt": "escolheu",
+          "ipa": "tʃoʊz",
+          "pos": "verbo",
+          "base": "choose"
+        },
+        {
+          "term": "furniture",
+          "pt": "móveis, mobília",
+          "ipa": "ˈfɜːrnɪtʃər",
+          "pos": "substantivo",
+          "note": "Não tem plural: “the furniture”, nunca “furnitures”."
+        },
+        {
+          "term": "himself",
+          "pt": "ele mesmo, pessoalmente",
+          "ipa": "hɪmˈself",
+          "pos": "pronome"
+        },
+        {
+          "term": "everything",
+          "pt": "tudo",
+          "ipa": "ˈevriθɪŋ",
+          "pos": "pronome"
+        },
+        {
+          "term": "look",
+          "pt": "parecer, ter aparência",
+          "ipa": "lʊk",
+          "pos": "verbo"
+        },
+        {
+          "term": "elegant",
+          "pt": "elegante",
+          "ipa": "ˈelɪɡənt",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "actually",
+          "pt": "na verdade",
+          "ipa": "ˈæktʃuəli",
+          "pos": "advérbio",
+          "falseFriend": "Não é “atualmente”. “Atualmente” é “currently”."
+        },
+        {
+          "term": "looked like",
+          "pt": "pareciam com, eram parecidas com",
+          "ipa": "lʊkt laɪk",
+          "pos": "expressão",
+          "base": "look like"
+        },
+        {
+          "term": "seem",
+          "pt": "parecer",
+          "ipa": "siːm",
+          "pos": "verbo"
+        },
+        {
+          "term": "seemed",
+          "pt": "parecia",
+          "ipa": "siːmd",
+          "pos": "verbo",
+          "base": "seem"
+        },
+        {
+          "term": "climbed",
+          "pt": "subiu em",
+          "ipa": "klaɪmd",
+          "pos": "verbo",
+          "base": "climb",
+          "note": "O “b” não é pronunciado."
+        },
+        {
+          "term": "ladder",
+          "pt": "escada (de mão)",
+          "ipa": "ˈlædər",
+          "pos": "substantivo",
+          "note": "A escada de degraus de uma casa é “stairs”."
+        },
+        {
+          "term": "worker",
+          "pt": "operário, trabalhador",
+          "ipa": "ˈwɜːrkər",
+          "pos": "substantivo"
+        },
+        {
+          "term": "hang",
+          "pt": "pendurar",
+          "ipa": "hæŋ",
+          "pos": "verbo"
+        },
+        {
+          "term": "curtains",
+          "pt": "cortinas",
+          "ipa": "ˈkɜːrtənz",
+          "pos": "substantivo",
+          "base": "curtain"
+        },
+        {
+          "term": "slipped",
+          "pt": "escorregou",
+          "ipa": "slɪpt",
+          "pos": "verbo",
+          "base": "slip"
+        },
+        {
+          "term": "hit",
+          "pt": "bateu",
+          "ipa": "hɪt",
+          "pos": "verbo",
+          "base": "hit",
+          "note": "O passado é igual ao presente: hit."
+        },
+        {
+          "term": "side",
+          "pt": "lateral do corpo, flanco",
+          "ipa": "saɪd",
+          "pos": "substantivo"
+        },
+        {
+          "term": "hurt",
+          "pt": "doeu",
+          "ipa": "hɜːrt",
+          "pos": "verbo",
+          "base": "hurt",
+          "note": "O passado é igual ao presente: hurt."
+        },
+        {
+          "term": "only",
+          "pt": "apenas, só",
+          "ipa": "ˈoʊnli",
+          "pos": "advérbio"
+        },
+        {
+          "term": "for a short time",
+          "pt": "por pouco tempo",
+          "ipa": "fər ə ʃɔːrt taɪm",
+          "pos": "expressão"
+        },
+        {
+          "term": "laughed about",
+          "pt": "riu de, achou graça de",
+          "ipa": "læft əˈbaʊt",
+          "pos": "expressão",
+          "base": "laugh about"
+        },
+        {
+          "term": "later",
+          "pt": "mais tarde",
+          "ipa": "ˈleɪtər",
+          "pos": "advérbio"
+        },
+        {
+          "term": "moved into",
+          "pt": "mudaram-se para",
+          "ipa": "muːvd ˈɪntuː",
+          "pos": "expressão",
+          "base": "move into"
+        },
+        {
+          "term": "perfect",
+          "pt": "perfeita",
+          "ipa": "ˈpɜːrfɪkt",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "yet",
+          "pt": "ainda (não)",
+          "ipa": "jet",
+          "pos": "advérbio"
+        },
+        {
+          "term": "accident",
+          "pt": "acidente",
+          "ipa": "ˈæksɪdənt",
+          "pos": "substantivo"
+        },
+        {
+          "term": "beginning",
+          "pt": "começo, início",
+          "ipa": "bɪˈɡɪnɪŋ",
+          "pos": "substantivo"
+        },
+        {
+          "term": "end",
+          "pt": "fim",
+          "ipa": "end",
+          "pos": "substantivo"
+        }
+      ]
+    },
+    {
+      "id": "ivan-ilyich-2",
+      "title": "What Did the Doctor Mean?",
+      "level": "A2",
+      "names": [
+        "Ivan"
+      ],
+      "paragraphs": [
+        [
+          "After some weeks, Ivan had a strange taste in his mouth and a pain in his side.",
+          "The pain did not go away.",
+          "He was often angry at home, and his wife did not understand why.",
+          "Finally, he went to see a famous doctor."
+        ],
+        [
+          "The doctor examined him and talked about his kidney and his appendix.",
+          "But Ivan had only one question: was it serious?",
+          "The doctor did not answer it.",
+          "He spoke to Ivan in the same distant way that Ivan spoke to people in court."
+        ],
+        [
+          "On the way home, Ivan thought about every word.",
+          "What did the doctor mean?",
+          "Did he know the truth?",
+          "Ivan took his medicine and visited other doctors, but each doctor had a different idea.",
+          "He did not get better."
+        ],
+        [
+          "His friends made jokes about his health.",
+          "His wife said that he did not follow the doctor's orders.",
+          "Nobody wanted to talk about his fear.",
+          "One day, Ivan looked in the mirror and saw a different man.",
+          "He realized that he was dying, and he felt completely alone."
+        ]
+      ],
+      "grammar": {
+        "category": "tempo verbal",
+        "title": "Passado com did: perguntas e negativas",
+        "explanation": "Para negar ou perguntar no passado, use “did”. Como o “did” já mostra o passado, o verbo principal volta à forma básica. Por isso é “did not go”, nunca “did not went”. Com o verbo “be” é diferente: não se usa “did” (was it serious?).",
+        "examples": [
+          {
+            "en": "The doctor did not answer.",
+            "pt": "O médico não respondeu. (não: did not answered)"
+          },
+          {
+            "en": "Did he know the truth?",
+            "pt": "Ele sabia a verdade? (não: did he knew)"
+          },
+          {
+            "en": "What did the doctor mean?",
+            "pt": "O que o médico quis dizer?"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "What did Ivan really want to know?",
+          "options": [
+            "If his illness was serious.",
+            "How much the medicine cost.",
+            "Where the kidney is."
+          ],
+          "answer": 0,
+          "explanation": "Ele só tinha uma pergunta: “was it serious?”. O médico falou de órgãos, mas não respondeu a isso."
+        },
+        {
+          "id": "q2",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "How was the doctor similar to Ivan?",
+          "options": [
+            "They were both ill.",
+            "They liked the same jokes.",
+            "They spoke to people in a distant way at work."
+          ],
+          "answer": 2,
+          "explanation": "O médico falou com Ivan do mesmo modo distante (“in the same distant way”) que Ivan, como juiz, falava com as pessoas no tribunal."
+        },
+        {
+          "id": "q3",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "Why did Ivan feel alone?",
+          "options": [
+            "His family left the house.",
+            "Nobody wanted to talk about his fear.",
+            "He did not have any friends."
+          ],
+          "answer": 1,
+          "explanation": "Havia gente por perto, mas ninguém queria falar do medo dele: “Nobody wanted to talk about his fear”."
+        },
+        {
+          "id": "q4",
+          "type": "grammar",
+          "category": "tempo verbal",
+          "prompt": "The pain did not ___ away.",
+          "options": [
+            "went",
+            "go",
+            "goes"
+          ],
+          "answer": 1,
+          "explanation": "Depois de “did not”, o verbo fica na forma básica: go. O passado já está no “did”."
+        },
+        {
+          "id": "q5",
+          "type": "grammar",
+          "category": "tempo verbal",
+          "prompt": "Choose the correct question.",
+          "options": [
+            "What the doctor said?",
+            "What did the doctor said?",
+            "What did the doctor say?"
+          ],
+          "answer": 2,
+          "explanation": "A ordem é: palavra de pergunta + did + pessoa + verbo na forma básica. Em português não há um “did”, por isso é fácil esquecê-lo."
+        }
+      ],
+      "writing": {
+        "prompt": "The doctor did not answer Ivan's question. Why do doctors sometimes do this? What do you do with your patients?",
+        "promptPt": "O médico não respondeu à pergunta de Ivan. Por que os médicos às vezes fazem isso? O que você faz com os seus pacientes?",
+        "starters": [
+          "Some doctors do not… because…",
+          "The doctor did not…",
+          "When a patient asks me…, I…"
+        ]
+      },
+      "glossary": [
+        {
+          "term": "strange",
+          "pt": "estranho",
+          "ipa": "streɪndʒ",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "taste",
+          "pt": "gosto, sabor",
+          "ipa": "teɪst",
+          "pos": "substantivo"
+        },
+        {
+          "term": "pain",
+          "pt": "dor",
+          "ipa": "peɪn",
+          "pos": "substantivo"
+        },
+        {
+          "term": "side",
+          "pt": "lateral do corpo, flanco",
+          "ipa": "saɪd",
+          "pos": "substantivo"
+        },
+        {
+          "term": "go away",
+          "pt": "passar, ir embora",
+          "ipa": "ɡoʊ əˈweɪ",
+          "pos": "expressão"
+        },
+        {
+          "term": "angry",
+          "pt": "irritado, com raiva",
+          "ipa": "ˈæŋɡri",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "finally",
+          "pt": "por fim, finalmente",
+          "ipa": "ˈfaɪnəli",
+          "pos": "advérbio"
+        },
+        {
+          "term": "examined",
+          "pt": "examinou",
+          "ipa": "ɪɡˈzæmɪnd",
+          "pos": "verbo",
+          "base": "examine"
+        },
+        {
+          "term": "kidney",
+          "pt": "rim",
+          "ipa": "ˈkɪdni",
+          "pos": "substantivo"
+        },
+        {
+          "term": "appendix",
+          "pt": "apêndice",
+          "ipa": "əˈpendɪks",
+          "pos": "substantivo"
+        },
+        {
+          "term": "only",
+          "pt": "apenas, só",
+          "ipa": "ˈoʊnli",
+          "pos": "advérbio"
+        },
+        {
+          "term": "serious",
+          "pt": "grave, sério",
+          "ipa": "ˈsɪriəs",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "distant",
+          "pt": "distante, frio",
+          "ipa": "ˈdɪstənt",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "way",
+          "pt": "jeito, modo",
+          "ipa": "weɪ",
+          "pos": "substantivo"
+        },
+        {
+          "term": "court",
+          "pt": "tribunal",
+          "ipa": "kɔːrt",
+          "pos": "substantivo"
+        },
+        {
+          "term": "on the way home",
+          "pt": "no caminho para casa",
+          "ipa": "ɑːn ðə weɪ hoʊm",
+          "pos": "expressão",
+          "note": "Não se diz “way to home”."
+        },
+        {
+          "term": "thought about",
+          "pt": "pensou em",
+          "ipa": "θɔːt əˈbaʊt",
+          "pos": "expressão",
+          "base": "think about",
+          "note": "Pensar “em” = think “about”, não “think in”."
+        },
+        {
+          "term": "mean",
+          "pt": "quis dizer",
+          "ipa": "miːn",
+          "pos": "verbo",
+          "note": "Com “did”, o verbo fica na forma básica; por isso “did… mean” é passado."
+        },
+        {
+          "term": "truth",
+          "pt": "verdade",
+          "ipa": "truːθ",
+          "pos": "substantivo"
+        },
+        {
+          "term": "took",
+          "pt": "tomou",
+          "ipa": "tʊk",
+          "pos": "verbo",
+          "base": "take",
+          "note": "Remédio se “toma” com “take”, não com “drink”."
+        },
+        {
+          "term": "medicine",
+          "pt": "remédio",
+          "ipa": "ˈmedɪsən",
+          "pos": "substantivo",
+          "falseFriend": "Aqui não é “medicina” (a ciência), e sim “remédio”. A mesma palavra tem os dois sentidos."
+        },
+        {
+          "term": "get better",
+          "pt": "melhorar (de saúde)",
+          "ipa": "ɡet ˈbetər",
+          "pos": "expressão"
+        },
+        {
+          "term": "made jokes",
+          "pt": "faziam piadas",
+          "ipa": "meɪd dʒoʊks",
+          "pos": "expressão",
+          "base": "make jokes"
+        },
+        {
+          "term": "health",
+          "pt": "saúde",
+          "ipa": "helθ",
+          "pos": "substantivo"
+        },
+        {
+          "term": "follow",
+          "pt": "seguir, obedecer",
+          "ipa": "ˈfɑːloʊ",
+          "pos": "verbo"
+        },
+        {
+          "term": "orders",
+          "pt": "ordens, recomendações",
+          "ipa": "ˈɔːrdərz",
+          "pos": "substantivo",
+          "base": "order"
+        },
+        {
+          "term": "nobody",
+          "pt": "ninguém",
+          "ipa": "ˈnoʊbədi",
+          "pos": "pronome",
+          "note": "“Nobody” já é negativo: nobody wanted (não “nobody didn't want”)."
+        },
+        {
+          "term": "fear",
+          "pt": "medo",
+          "ipa": "fɪr",
+          "pos": "substantivo"
+        },
+        {
+          "term": "mirror",
+          "pt": "espelho",
+          "ipa": "ˈmɪrər",
+          "pos": "substantivo"
+        },
+        {
+          "term": "realized",
+          "pt": "percebeu, deu-se conta",
+          "ipa": "ˈriːəlaɪzd",
+          "pos": "verbo",
+          "base": "realize",
+          "falseFriend": "Não é “realizou”. “Realizar” algo é “carry out” ou “achieve”."
+        },
+        {
+          "term": "dying",
+          "pt": "morrendo",
+          "ipa": "ˈdaɪɪŋ",
+          "pos": "verbo",
+          "base": "die"
+        },
+        {
+          "term": "felt",
+          "pt": "sentiu-se",
+          "ipa": "felt",
+          "pos": "verbo",
+          "base": "feel"
+        },
+        {
+          "term": "completely",
+          "pt": "completamente",
+          "ipa": "kəmˈpliːtli",
+          "pos": "advérbio"
+        },
+        {
+          "term": "alone",
+          "pt": "sozinho",
+          "ipa": "əˈloʊn",
+          "pos": "adjetivo"
+        }
+      ]
+    },
+    {
+      "id": "ivan-ilyich-3",
+      "title": "Gerasim and the Light",
+      "level": "A2",
+      "names": [
+        "Ivan",
+        "Gerasim"
+      ],
+      "paragraphs": [
+        [
+          "In the last months, Ivan stayed in his room.",
+          "At night, he could not sleep.",
+          "The pain was terrible, but the lies were worse.",
+          "Everyone knew that he was dying, but they pretended that he was just ill."
+        ],
+        [
+          "Only one person was honest: Gerasim, a young servant.",
+          "He was strong, kind and cheerful.",
+          "He often sat with Ivan and held his legs up, because this helped with the pain.",
+          "Gerasim said simply that everyone dies one day, so he was happy to help."
+        ],
+        [
+          "Slowly, Ivan began to ask a difficult question.",
+          "What if his whole life was wrong?",
+          "He remembered his childhood, and those days were the only really happy ones."
+        ],
+        [
+          "On the last day, his son came quietly into the room.",
+          "Ivan's hand touched the boy's head.",
+          "The boy kissed it and cried.",
+          "Ivan opened his eyes and saw his wife, with tears on her face.",
+          "At that moment, he felt sorry for them, not for himself.",
+          "He looked for his old fear of death, but he could not find it.",
+          "In its place, there was light."
+        ]
+      ],
+      "grammar": {
+        "category": "preposição",
+        "title": "In, on e at: quando usar cada um",
+        "explanation": "Em português, “em” serve para quase tudo. Em inglês, pense do maior para o menor. IN para períodos longos e espaços fechados (in the last months, in his room). ON para dias e superfícies (on the last day, on her face). AT para momentos e pontos exatos (at that moment, at 6 o'clock). “At night” é uma expressão fixa.",
+        "examples": [
+          {
+            "en": "In the last months, he stayed in his room.",
+            "pt": "Nos últimos meses, ele ficou no quarto."
+          },
+          {
+            "en": "On the last day, his son came.",
+            "pt": "No último dia, o filho dele veio."
+          },
+          {
+            "en": "At night, he could not sleep.",
+            "pt": "À noite, ele não conseguia dormir."
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q1",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "What was worse than the pain for Ivan?",
+          "options": [
+            "The lies of the people near him.",
+            "The food in the house.",
+            "The cost of the doctors."
+          ],
+          "answer": 0,
+          "explanation": "“The lies were worse”: todos sabiam que ele estava morrendo, mas fingiam que era só uma doença."
+        },
+        {
+          "id": "q2",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "Why was Gerasim different from the others?",
+          "options": [
+            "He was a doctor.",
+            "He was honest about death.",
+            "He was Ivan's son."
+          ],
+          "answer": 1,
+          "explanation": "Só ele era honesto (“Only one person was honest”). Dizia com simplicidade que todo mundo morre um dia."
+        },
+        {
+          "id": "q3",
+          "type": "comprehension",
+          "category": "compreensão",
+          "prompt": "What changed for Ivan on the last day?",
+          "options": [
+            "He became angry with his son.",
+            "The doctors found a new medicine.",
+            "He was not afraid of death anymore."
+          ],
+          "answer": 2,
+          "explanation": "Ele procurou o antigo medo da morte e não o encontrou: “he could not find it”. No lugar dele, havia luz."
+        },
+        {
+          "id": "q4",
+          "type": "grammar",
+          "category": "preposição",
+          "prompt": "The doctor visited him ___ Friday.",
+          "options": [
+            "in",
+            "at",
+            "on"
+          ],
+          "answer": 2,
+          "explanation": "Com dias da semana e datas, use “on”: on Friday, on the last day, on May 5th."
+        },
+        {
+          "id": "q5",
+          "type": "grammar",
+          "category": "preposição",
+          "prompt": "I study early ___ the morning, not ___ night.",
+          "options": [
+            "in / at",
+            "at / in",
+            "on / on"
+          ],
+          "answer": 0,
+          "explanation": "Partes do dia usam “in” (in the morning, in the evening). “At night” é a exceção que vale decorar."
+        }
+      ],
+      "writing": {
+        "prompt": "Gerasim helped Ivan with simple actions and the truth. Write about a person who helped you, or a patient that you remember.",
+        "promptPt": "Gerasim ajudou Ivan com gestos simples e com a verdade. Escreva sobre alguém que ajudou você ou sobre um paciente de quem você se lembra (sem dizer o nome).",
+        "starters": [
+          "I remember a patient who…",
+          "On that day, …",
+          "He/She helped me because…"
+        ]
+      },
+      "glossary": [
+        {
+          "term": "last",
+          "pt": "últimos, último",
+          "ipa": "læst",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "stayed",
+          "pt": "ficou, permaneceu",
+          "ipa": "steɪd",
+          "pos": "verbo",
+          "base": "stay"
+        },
+        {
+          "term": "at night",
+          "pt": "à noite",
+          "ipa": "ət naɪt",
+          "pos": "expressão"
+        },
+        {
+          "term": "pain",
+          "pt": "dor",
+          "ipa": "peɪn",
+          "pos": "substantivo"
+        },
+        {
+          "term": "lies",
+          "pt": "mentiras",
+          "ipa": "laɪz",
+          "pos": "substantivo",
+          "base": "lie"
+        },
+        {
+          "term": "worse",
+          "pt": "piores",
+          "ipa": "wɜːrs",
+          "pos": "adjetivo",
+          "base": "bad"
+        },
+        {
+          "term": "everyone",
+          "pt": "todo mundo",
+          "ipa": "ˈevriwʌn",
+          "pos": "pronome",
+          "note": "Vai com verbo no singular: everyone dies."
+        },
+        {
+          "term": "dying",
+          "pt": "morrendo",
+          "ipa": "ˈdaɪɪŋ",
+          "pos": "verbo",
+          "base": "die"
+        },
+        {
+          "term": "pretended",
+          "pt": "fingiam",
+          "ipa": "prɪˈtendɪd",
+          "pos": "verbo",
+          "base": "pretend",
+          "falseFriend": "Não é “pretendiam”. “Pretender” é “intend” ou “plan”."
+        },
+        {
+          "term": "ill",
+          "pt": "doente",
+          "ipa": "ɪl",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "only one",
+          "pt": "só uma",
+          "ipa": "ˈoʊnli wʌn",
+          "pos": "expressão"
+        },
+        {
+          "term": "honest",
+          "pt": "honesta",
+          "ipa": "ˈɑːnɪst",
+          "pos": "adjetivo",
+          "note": "O “h” não é pronunciado."
+        },
+        {
+          "term": "servant",
+          "pt": "criado, empregado da casa",
+          "ipa": "ˈsɜːrvənt",
+          "pos": "substantivo"
+        },
+        {
+          "term": "kind",
+          "pt": "gentil, bondoso",
+          "ipa": "kaɪnd",
+          "pos": "adjetivo",
+          "note": "“Kind” também pode ser “tipo”: a kind of book."
+        },
+        {
+          "term": "cheerful",
+          "pt": "alegre, bem-humorado",
+          "ipa": "ˈtʃɪrfəl",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "held",
+          "pt": "segurava",
+          "ipa": "held",
+          "pos": "verbo",
+          "base": "hold"
+        },
+        {
+          "term": "up",
+          "pt": "para cima, no alto",
+          "ipa": "ʌp",
+          "pos": "advérbio"
+        },
+        {
+          "term": "simply",
+          "pt": "com simplicidade",
+          "ipa": "ˈsɪmpli",
+          "pos": "advérbio"
+        },
+        {
+          "term": "dies",
+          "pt": "morre",
+          "ipa": "daɪz",
+          "pos": "verbo",
+          "base": "die"
+        },
+        {
+          "term": "slowly",
+          "pt": "aos poucos, devagar",
+          "ipa": "ˈsloʊli",
+          "pos": "advérbio"
+        },
+        {
+          "term": "began",
+          "pt": "começou",
+          "ipa": "bɪˈɡæn",
+          "pos": "verbo",
+          "base": "begin"
+        },
+        {
+          "term": "what if",
+          "pt": "e se",
+          "ipa": "wʌt ɪf",
+          "pos": "expressão"
+        },
+        {
+          "term": "whole",
+          "pt": "inteira",
+          "ipa": "hoʊl",
+          "pos": "adjetivo",
+          "note": "O “w” não é pronunciado: soa como “hole”."
+        },
+        {
+          "term": "wrong",
+          "pt": "errada",
+          "ipa": "rɔːŋ",
+          "pos": "adjetivo",
+          "note": "O “w” não é pronunciado."
+        },
+        {
+          "term": "remembered",
+          "pt": "lembrou-se de",
+          "ipa": "rɪˈmembərd",
+          "pos": "verbo",
+          "base": "remember"
+        },
+        {
+          "term": "childhood",
+          "pt": "infância",
+          "ipa": "ˈtʃaɪldhʊd",
+          "pos": "substantivo"
+        },
+        {
+          "term": "only",
+          "pt": "únicos",
+          "ipa": "ˈoʊnli",
+          "pos": "adjetivo"
+        },
+        {
+          "term": "ones",
+          "pt": "os (os dias), usado para não repetir “days”",
+          "ipa": "wʌnz",
+          "pos": "pronome",
+          "base": "one"
+        },
+        {
+          "term": "quietly",
+          "pt": "em silêncio, sem fazer barulho",
+          "ipa": "ˈkwaɪətli",
+          "pos": "advérbio"
+        },
+        {
+          "term": "touched",
+          "pt": "tocou",
+          "ipa": "tʌtʃt",
+          "pos": "verbo",
+          "base": "touch"
+        },
+        {
+          "term": "kissed",
+          "pt": "beijou",
+          "ipa": "kɪst",
+          "pos": "verbo",
+          "base": "kiss"
+        },
+        {
+          "term": "cried",
+          "pt": "chorou",
+          "ipa": "kraɪd",
+          "pos": "verbo",
+          "base": "cry"
+        },
+        {
+          "term": "tears",
+          "pt": "lágrimas",
+          "ipa": "tɪrz",
+          "pos": "substantivo",
+          "base": "tear"
+        },
+        {
+          "term": "moment",
+          "pt": "momento",
+          "ipa": "ˈmoʊmənt",
+          "pos": "substantivo"
+        },
+        {
+          "term": "felt sorry for",
+          "pt": "sentiu pena de",
+          "ipa": "felt ˈsɑːri fər",
+          "pos": "expressão",
+          "base": "feel sorry for"
+        },
+        {
+          "term": "himself",
+          "pt": "si mesmo",
+          "ipa": "hɪmˈself",
+          "pos": "pronome"
+        },
+        {
+          "term": "looked for",
+          "pt": "procurou",
+          "ipa": "lʊkt fɔːr",
+          "pos": "expressão",
+          "base": "look for"
+        },
+        {
+          "term": "fear",
+          "pt": "medo",
+          "ipa": "fɪr",
+          "pos": "substantivo"
+        },
+        {
+          "term": "death",
+          "pt": "morte",
+          "ipa": "deθ",
+          "pos": "substantivo"
+        },
+        {
+          "term": "in its place",
+          "pt": "no lugar dele",
+          "ipa": "ɪn ɪts pleɪs",
+          "pos": "expressão"
+        },
+        {
+          "term": "light",
+          "pt": "luz",
+          "ipa": "laɪt",
+          "pos": "substantivo"
+        }
+      ]
+    }
+  ]
+}
